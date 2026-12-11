@@ -1,6 +1,4 @@
 <?php
-declare( strict_types = 1 );
-
 namespace Wikimedia\RemexHtml\Serializer;
 
 use Wikimedia\RemexHtml\TreeBuilder\TreeHandler;

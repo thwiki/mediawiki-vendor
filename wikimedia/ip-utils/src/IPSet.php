@@ -1,6 +1,4 @@
 <?php
-declare( strict_types = 1 );
-
 /**
  * Copyright 2014, 2015 Brandon Black <blblack@gmail.com>
  *

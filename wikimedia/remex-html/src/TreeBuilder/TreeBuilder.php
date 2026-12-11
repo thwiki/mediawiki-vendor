@@ -1,5 +1,4 @@
 <?php
-declare( strict_types = 1 );
 
 namespace Wikimedia\RemexHtml\TreeBuilder;
 
@@ -207,7 +206,7 @@ class TreeBuilder {
 	 * Find the appropriate place for inserting a node.
 	 *
 	 * @param Element|null $target The override target
-	 * @return array{0: int, 1: Element|null} A list with the preposition in the first element, and the
+	 * @return array A list with the preposition in the first element, and the
 	 *   reference node in the second element.
 	 */
 	private function appropriatePlace( $target = null ) {
@@ -569,9 +568,7 @@ class TreeBuilder {
 			$lastNode = $furthestBlock;
 			$nodeIndex = $furthestBlockIndex;
 			$isAFE = false;
-			/** @var array<int,true> $stackRemovals */
 			$stackRemovals = [];
-			/** @var array{0: int, 1: Element|null, 2: Element} $insertions */
 			$insertions = [];
 
 			// Inner loop

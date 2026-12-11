@@ -1,5 +1,4 @@
 <?php
-declare( strict_types = 1 );
 
 namespace Wikimedia\RemexHtml\Serializer;
 
@@ -46,7 +45,7 @@ class SerializerWithTracer extends Serializer {
 
 	/** @inheritDoc */
 	public function endDocument( $pos ) {
-		if ( $this->nodes ) {
+		if ( count( $this->nodes ) ) {
 			$nodeTags = '';
 			foreach ( $this->nodes as $node ) {
 				if ( $nodeTags !== '' ) {

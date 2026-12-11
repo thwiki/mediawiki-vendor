@@ -1,6 +1,4 @@
 <?php
-declare( strict_types = 1 );
-
 namespace Wikimedia\RemexHtml\TreeBuilder;
 
 use Wikimedia\RemexHtml\HTMLData;
@@ -71,16 +69,18 @@ class SimpleStack extends Stack {
 
 	/** @inheritDoc */
 	public function push( Element $elt ) {
-		$this->elements[] = $elt;
+		$n = count( $this->elements );
+		$this->elements[$n] = $elt;
 		$this->current = $elt;
-		$elt->stackIndex = array_key_last( $this->elements );
+		$elt->stackIndex = $n;
 	}
 
 	/** @inheritDoc */
 	public function pop() {
 		$elt = array_pop( $this->elements );
 		$elt->stackIndex = null;
-		$this->current = array_last( $this->elements );
+		$n = count( $this->elements );
+		$this->current = $n ? $this->elements[$n - 1] : null;
 		return $elt;
 	}
 
@@ -90,7 +90,7 @@ class SimpleStack extends Stack {
 		$this->elements[$idx] = $elt;
 		$oldElt->stackIndex = null;
 		$elt->stackIndex = $idx;
-		if ( $idx === array_key_last( $this->elements ) ) {
+		if ( $idx === count( $this->elements ) - 1 ) {
 			$this->current = $elt;
 		}
 	}

@@ -1,5 +1,4 @@
 <?php
-declare( strict_types = 1 );
 
 namespace Wikimedia\RemexHtml\Serializer;
 
@@ -8,6 +7,10 @@ namespace Wikimedia\RemexHtml\Serializer;
  * in the Tokenizer.
  */
 class FastFormatter implements Formatter {
+	/** @inheritDoc */
+	public function __construct( $options = [] ) {
+	}
+
 	/**
 	 * @inheritDoc
 	 */
