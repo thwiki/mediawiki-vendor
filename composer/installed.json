@@ -1498,17 +1498,17 @@
         },
         {
             "name": "mediawiki/semantic-media-wiki",
-            "version": "7.4.0",
-            "version_normalized": "7.4.0.0",
+            "version": "7.4.1",
+            "version_normalized": "7.4.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/SemanticMediaWiki/SemanticMediaWiki.git",
-                "reference": "abc03e35bc79a959d5fe802e61eeea49c22c2d92"
+                "reference": "bcc3cbf4884f0474232a68d3eff060f93a506379"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/SemanticMediaWiki/SemanticMediaWiki/zipball/abc03e35bc79a959d5fe802e61eeea49c22c2d92",
-                "reference": "abc03e35bc79a959d5fe802e61eeea49c22c2d92",
+                "url": "https://api.github.com/repos/SemanticMediaWiki/SemanticMediaWiki/zipball/bcc3cbf4884f0474232a68d3eff060f93a506379",
+                "reference": "bcc3cbf4884f0474232a68d3eff060f93a506379",
                 "shasum": ""
             },
             "require": {
@@ -1532,7 +1532,7 @@
             "suggest": {
                 "mediawiki/semantic-result-formats": "Provides additional result formats for queries of structured data"
             },
-            "time": "2026-11-02T22:17:12+00:00",
+            "time": "2026-11-10T23:03:53+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "branch-alias": {
@@ -1603,17 +1603,17 @@
         },
         {
             "name": "mediawiki/semantic-result-formats",
-            "version": "6.0.1",
-            "version_normalized": "6.0.1.0",
+            "version": "6.0.2",
+            "version_normalized": "6.0.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/SemanticMediaWiki/SemanticResultFormats.git",
-                "reference": "de187b20804692e4202f129a0df69fd4b082d4bc"
+                "reference": "7c91f61d3cf54fa377de74f69fdb59e03ad52774"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/SemanticMediaWiki/SemanticResultFormats/zipball/de187b20804692e4202f129a0df69fd4b082d4bc",
-                "reference": "de187b20804692e4202f129a0df69fd4b082d4bc",
+                "url": "https://api.github.com/repos/SemanticMediaWiki/SemanticResultFormats/zipball/7c91f61d3cf54fa377de74f69fdb59e03ad52774",
+                "reference": "7c91f61d3cf54fa377de74f69fdb59e03ad52774",
                 "shasum": ""
             },
             "require": {
@@ -1635,7 +1635,7 @@
                 "phpoffice/phpexcel": "Required for 'format=excel'",
                 "phpoffice/phpspreadsheet": "Required for 'format=spreadsheet'"
             },
-            "time": "2026-10-25T22:35:49+00:00",
+            "time": "2026-11-25T11:36:38+00:00",
             "type": "mediawiki-extension",
             "installation-source": "dist",
             "autoload": {
